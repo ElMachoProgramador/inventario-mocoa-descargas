@@ -1,3 +1,5 @@
-versionCode=4014
+versionCode=4016
 
-Registro Google/correo con elección Auxiliar o Coordinador sin activación especial; perfiles existentes pueden cambiar su propio cargo; el permiso de Drive sigue separado. Controles Drive simplificados: configuración visible solo cuando falta, desconexión solo para coordinador con confirmación y envío sin preparación duplicada. Carpetas centrales del propietario preconfiguradas, sin crear duplicados en producción; autorización Google todavía necesaria. Sesión conservada al cerrar la app, con vencimiento tras 7 días sin usarla y cierre manual. PIN alternativo sin internet. Pantalla de acceso con Google o correo verificado, reenvío y recuperación; Firebase configurado. Picker nativo de Drive y navegación simplificada por rol. Datos locales conservados y firma original. Registro/verificación de correo real y Drive entre celulares pendientes de validar por el propietario. Entrega parcial 2.2-A: las etapas de nuevas reglas de inventario siguen pendientes. Android solicita confirmar la instalación.
+Antes de actualizar, respalda tus datos, revisa los cierres pendientes y solicita tu usuario y contraseña temporal al administrador. Instala sobre la versión anterior sin desinstalar. El historial local se conserva por separado. Los saldos anteriores no se trasladan automáticamente.
+
+La versión 2.3.0 incorpora acceso por rol, cambio obligatorio de contraseña al ingresar por primera vez, plantillas de conteo sincronizadas, avisos de cierre y comparación de Excel por identificadores. Android te pedirá confirmar la instalación.
