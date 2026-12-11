@@ -1,5 +1,5 @@
-versionCode=4016
+versionCode=4017
 
-Antes de actualizar, respalda tus datos, revisa los cierres pendientes y solicita tu usuario y contraseña temporal al administrador. Instala sobre la versión anterior sin desinstalar. El historial local se conserva por separado. Los saldos anteriores no se trasladan automáticamente.
+Se corrigió el registro de usuarios con espacios, tildes y ñ. Ahora puedes mostrar u ocultar cada contraseña. Administración puede editar y eliminar usuarios sin borrar los conteos enviados. Antes de retirar una cuenta o cambiar su cargo, comprueba que no tenga envíos pendientes.
 
-La versión 2.3.0 incorpora acceso por rol, cambio obligatorio de contraseña al ingresar por primera vez, plantillas de conteo sincronizadas, avisos de cierre y comparación de Excel por identificadores. Android te pedirá confirmar la instalación.
+Instala sobre la versión anterior sin desinstalar. Si vienes de 2.2, respalda tus datos y solicita una cuenta al administrador. El historial anterior queda separado y los saldos no se trasladan automáticamente.
